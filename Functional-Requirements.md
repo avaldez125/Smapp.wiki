@@ -6,4 +6,4 @@
 | 3 | Delete content | High | N/A |
 | 4 | View content posted by others | High | Will require the previous 3 requirements to be implemented |
 | 5 | "Like" content posted by others | Low | Requirement 4 is a prerequisite |
-| 5 | "Share" content posted by others | Low | Requirement 4, 1 are prerequisites |
+| 6 | "Share" content posted by others | Low | Requirement 4, 1 are prerequisites |
