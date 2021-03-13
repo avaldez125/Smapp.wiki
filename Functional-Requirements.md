@@ -1,0 +1,1 @@
+The functional requirements for Smapp are as follows: 
